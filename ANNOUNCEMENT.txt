@@ -1,0 +1,14 @@
+- Response API -> Laravel != Golang
+- Fitur Scan barcode & Integrasi dengan Midtrans
+- BaseUrl -> http://localhost:8000 ---> http://localhost:8080
+- Endpoint 40% - 50% perbedaan endpoint API
+- Storage file -> supabase
+
+
+{
+    "data":{
+        "mechant_products":[],
+        "pagination":{}
+    },
+    "message":"",
+}
